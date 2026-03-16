@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(61, 118, 99);
+    text-align: center;
+    align-items: center;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    list-style: square;
+}
+
+img {
+    height: 200px;
+    width: 300px;
+}
+
+h1 {
+    color: rgb(215, 196, 25);
+}
+
+ul {
+    list-style: none;
+}
